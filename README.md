@@ -334,7 +334,7 @@ calculator.css
 ```
 # OUTPUT
 
-![alt text](image.png)
+![alt text](src/image.png)
 
 # RESULT
 The program for developing a simple calculator in React.js is executed successfully.
